@@ -43,11 +43,13 @@ while True:
 ```
 sever
 ```
+
 <img width="1113" height="250" alt="715081109-8867b549-e65f-4aef-ae88-54d206ba2ccb" src="https://github.com/user-attachments/assets/975b5edc-4fad-40ef-8b89-1e96d7be75e3" />
 ```
 client
 ```
 <img width="1116" height="260" alt="715081223-9583cc87-8280-43a7-86d9-47500d01f118" src="https://github.com/user-attachments/assets/8bdc0d30-9365-44e1-b006-9136baf78a69" />
+```
 ```
 
 ## RESULT
